@@ -3,21 +3,6 @@ function show(html){content.innerHTML=html;if(!dialog.open)dialog.showModal()}
 document.querySelectorAll('.works').forEach(b=>b.onclick=()=>show($('template').innerHTML))
 $('.close').onclick=()=>dialog.close()
 dialog.onclick=e=>{if(e.target===dialog&& !dialog.matches(':hover'))dialog.close()}
-if(mode==='iris'){
- const sum=$('#sum'),choices=[...document.querySelectorAll('[data-value]')]
- sum.oninput=()=>choices.forEach(b=>b.classList.toggle('active',+sum.value===+b.dataset.value))
- choices.forEach(b=>b.onclick=()=>{sum.value=b.dataset.value;sum.oninput()})
- $('#donate').onsubmit=e=>{
- e.preventDefault()
- const amount=(+sum.value).toLocaleString('ru-RU')+' ₽'
- show('<small>СБП / СИМУЛЯЦИЯ</small><h2>'+amount+'</h2><p>Поддержать lolkik166 в деморежиме? Банк не подключён, списания не будет.</p><button class="solid">Подтвердить демо ↗</button><br><button id="cancel">Отмена</button>')
- $('#cancel').onclick=()=>dialog.close()
- $('#content .solid').onclick=()=>{
- show('<small>IRIS / ДЕМО</small><h2>Спасибо!</h2><p>Тестовый донат на '+amount+' завершён. Деньги не переводились.</p><button class="solid">Готово ✓</button>')
- $('#content button').onclick=()=>dialog.close()
- }
- }
-}
 const c=$('canvas'),g=mode==='flux'?null:c.getContext('2d'),{sin,cos,PI,random}=Math,T=PI*2
 let w,h,d,x=0,y=0,tx=0,ty=0,t=0,last=0,paused=matchMedia('(prefers-reduced-motion: reduce)').matches,draw,dirty=true
 onpointermove=e=>{tx=e.clientX/innerWidth*2-1;ty=e.clientY/innerHeight*2-1;if(mode==="iris"){let r=c.getBoundingClientRect();tx=Math.tanh((e.clientX-r.left-w/2)/(w*.36));ty=Math.tanh((e.clientY-r.top-h/2)/(h*.37))}}
@@ -129,4 +114,5 @@ function iris(){
  }
 }
 onresize=resize;resize();requestAnimationFrame(loop)
+
 
