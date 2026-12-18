@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#53212b">
+<title>VÉLUNE — коллекция ухода за кожей</title>
+<meta name="description" content="Подберите свой ритуал ухода за лицом. Интерактивная демовитрина VÉLUNE с подбором средств и управлением каталогом.">
+<meta property="og:title" content="VÉLUNE — ритуалы ухода за кожей">
+<meta property="og:description" content="Пример магазина косметики от Юсуфа Рагимова. Подбор ухода, корзина и управление товарами.">
+<meta property="og:image" content="https://lolkik166.github.io/neon-portfolio/velune/img/share.jpg">
+<meta property="og:type" content="website">
+<link rel="icon" href="mark.svg">
+<link rel="preload" href="img/hero.webp" as="image">
+<link rel="stylesheet" href="style.css">
+<script defer src="shop.js"></script>
+</head>
+<body id="top">
+<div class="ribbon">
+<a href="../#works"><svg><use href="icons.svg#ArrowLeft"/></svg> Портфолио</a>
+<span>Бесплатная доставка от 5 000 ₽</span>
+<button data-act="manage"><svg><use href="icons.svg#Settings2"/></svg>Демо · Управление</button>
+</div>
+<header>
+<nav><button class="burger" data-act="menu" aria-label="Меню"><svg><use href="icons.svg#Menu"/></svg></button>
+<a href="#catalog">Каталог</a><button data-act="quiz">Подбор ухода</button><a href="#brand">О бренде</a></nav>
+<a class="logo" href="#top">VÉLUNE</a>
+<div class="icons">
+<button aria-label="Поиск" data-act="search"><svg><use href="icons.svg#Search"/></svg></button>
+<button aria-label="Избранное" data-act="saved"><svg><use href="icons.svg#Heart"/></svg><b id="likes" hidden></b></button>
+<button aria-label="Корзина" data-act="bag"><svg><use href="icons.svg#ShoppingBag"/></svg><b id="count" hidden></b></button>
+</div>
+</header>
+<main>
+<section class="hero">
+<div class="scene"><img alt="Сыворотка Rose Dew и крем Silk Cream на камне рядом с розовым пионом" fetchpriority="high" src="img/hero.webp" width="1871" height="840">
+<button class="spot first" data-act="detail" data-id="rose" aria-label="Открыть Rose Dew"><span>Rose Dew</span></button>
+<button class="spot second" data-act="detail" data-id="silk" aria-label="Открыть Silk Cream"><span>Silk Cream</span></button>
+</div>
+<div class="story">
+<div class="eyebrow">Коллекция ухода за лицом</div>
+<h1>Естественное<br><em>сияние кожи</em></h1>
+<p>Лёгкие текстуры и нежные ароматы для&nbsp;ежедневного ритуала ухода.</p>
+<a class="cta" href="#catalog">Смотреть коллекцию <svg><use href="icons.svg#MoveRight"/></svg></a>
+</div>
+</section>
+<section id="catalog" class="wrap">
+<div class="title"><h2>Коллекция <sup id="amount"></sup></h2>
+<label class="sort"><svg><use href="icons.svg#SlidersHorizontal"/></svg><select aria-label="Сортировка" id="sort"><option value="all">По умолчанию</option><option value="asc">Сначала дешевле</option><option value="desc">Сначала дороже</option><option value="fav">В избранном</option></select><svg><use href="icons.svg#ChevronDown"/></svg></label></div>
+<div id="filters"></div>
+<div id="products"></div>
+</section>
+<section id="ritual">
+<img src="img/face.webp" alt="Девушка наносит крем на щёку" width="621" height="621" loading="lazy">
+<div><div class="eyebrow">Персональный подбор</div><h2>Уход <em>в вашем<br>ритме</em></h2>
+<p>Утром пара минут, вечером целый час? Расскажите, какие текстуры вам нравятся и сколько времени есть на уход. Мы соберём набор из нашей коллекции.</p>
+<button class="cta" data-act="quiz">Подобрать уход <svg><use href="icons.svg#MoveRight"/></svg></button></div>
+</section>
+<section id="brand" class="wrap">
+<div><div class="eyebrow">О VÉLUNE</div><h2>Удовольствие<br><em>в мелочах</em></h2>
+<p>Лопающиеся пузырьки пенки. Прохлада первой капли сыворотки. Тёплые ладони на щеках. Мы создаём уход для тех, кто любит такие маленькие паузы в течение дня.</p></div>
+<img loading="lazy" alt="Перламутровая текстура крема" src="img/cream.webp" width="621" height="621">
+</section>
+<section id="faq" class="wrap">
+<h2>Частые <em>вопросы</em></h2>
+<div><details><summary>С чего начать подбор ухода?</summary><p>Ответьте на два вопроса, чтобы собрать свой набор. Описание и способ применения можно посмотреть на странице каждого средства.</p><button class="link" data-act="quiz">Подобрать средства</button></details>
+<details><summary>Как работают доставка и оплата?</summary><p>В демоверсии есть бесплатный самовывоз и курьерская доставка за 350 ₽. От 5 000 ₽ после скидки доставка бесплатна. СБП и оплата при получении показаны в тестовом режиме. Заказ никуда не отправляется.</p></details>
+<details><summary>Как применить промокод?</summary><p>Введите VELUNE10 в корзине до оформления заказа, чтобы увидеть скидку 10% на товары.</p></details>
+<details><summary>Можно попробовать добавить свой товар?</summary><p>Да. Откройте «Управление», выберите «Добавить товар», укажите цену, название и загрузите фото. Изменения видны только в этом браузере.</p><button class="link" data-act="manage">Открыть управление</button></details></div>
+</section>
+</main>
+<footer><div class="foot"><a href="#top" class="logo">VÉLUNE</a><div><a href="#catalog">Каталог</a><button data-act="quiz">Подбор ухода</button><button data-act="history">Мои заказы</button></div><div><a href="#faq">Вопросы и ответы</a><button data-act="manage">Управление магазином</button><a href="../#contacts">Обсудить похожий сайт ↗</a></div></div>
+<div class="base"><span>Демопроект Юсуфа Рагимова · Вымышленный бренд</span><span>Покупки и оплата имитируются</span></div></footer>
+<dialog id="panel" aria-labelledby="panelTitle"><div class="paneltop"><button data-act="back" aria-label="Назад" id="back"><svg><use href="icons.svg#ArrowLeft"/></svg></button><h2 id="panelTitle"></h2><button data-act="close" aria-label="Закрыть"><svg><use href="icons.svg#X"/></svg></button></div><div id="content"></div></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<noscript>Для работы демонстрационного магазина включите JavaScript.</noscript>
+</body></html>

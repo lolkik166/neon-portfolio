@@ -2,6 +2,7 @@
 const $=s=>document.querySelector(s)
 const all=s=>[...document.querySelectorAll(s)]
 const cases=[
+ ['velune','VÉLUNE','Магазин косметики','Подбор ухода','Покупатель собирает набор за два шага и оформляет заказ. В разделе «Управление» можно загрузить фото товара, изменить цену и посмотреть заказы.','Каталог и заказы'],
  ['core','CORE','Компьютерный клуб','Бронирование мест','Игрок сравнивает сборки, отмечает на схеме сразу несколько свободных компьютеров и видит цену за всю команду.','Онлайн-запись'],
  ['ronin','RONIN','Барбершоп','Запись к мастеру','Клиент выбирает услугу, мастера и время. Если планы изменятся, он сможет перенести визит через личный кабинет.','Онлайн-запись'],
  ['iris','IRIS','VPN-сервис','Продажа подписок','Покупатель указывает число устройств и срок, сравнивает тарифы в своём бюджете и получает тестовый доступ.','Каталог и заказы'],
@@ -19,8 +20,8 @@ function rotate(n){
  const a=$('.desktop img'),b=$('.mobile img')
  a.src=asset(key,'catalog');b.src=asset(key,'phone')
  a.alt='Каталог '+name;b.alt=name+' на смартфоне'
- $('#caption').innerHTML=name+' · '+type+' '+up
- $('#count').textContent='0'+(current+1)+' / 05'
+ $('#caption').innerHTML=name+' · '+(key==='velune'?'Косметика':type)+' '+up
+ $('#count').textContent='0'+(current+1)+' / '+String(cases.length).padStart(2,'0')
  if(!reduce.matches)box.animate([{opacity:.22,translate:'18px 0'},{opacity:1,translate:'0 0'}],{duration:420,easing:'ease-out'})
 }
 const reduce=matchMedia('(prefers-reduced-motion:reduce)')
@@ -50,7 +51,7 @@ all('.cover').forEach(a=>follows(a,17,12))
 function view(mode){
  const [key,name]=cases[selected]
  $('#shot').src=asset(key,mode)
- $('#shot').alt=name+' — '+({catalog:'каталог',start:'регистрация',phone:'версия для телефона'})[mode]
+ $('#shot').alt=name+' — '+document.querySelector('[data-view='+mode+']').textContent
  $('.screen').classList.toggle('portrait',mode==='phone')
  all('[data-view]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.view===mode)))
 }
@@ -59,7 +60,11 @@ function showProject(n,mode='catalog'){
  let [key,name,type,topic,desc]=cases[n]
  $('#caseName').textContent=name+' · '+topic
  $('#caseType').textContent=type
- $('#demo').href=key+'/index.html'
+ const beauty=key==='velune'
+ $('[data-view=catalog]').textContent=beauty?'Витрина':'Каталог'
+ $('[data-view=start]').textContent=beauty?'Каталог':'Регистрация'
+ $('.caseinfo small').textContent=beauty?'Демо без регистрации. Изменения видны только в вашем браузере, оплата тестовая.':'Демоверсия с тестовой регистрацией. Без реальных списаний.'
+ $('#demo').href=key+'/'
  $('#explain').textContent=desc
  view(mode)
  $('#case').showModal()
