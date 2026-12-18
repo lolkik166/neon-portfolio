@@ -35,7 +35,7 @@ function header(signed){
  return `<header><a class="mark" href="./index.html">${logo(k)}</a>
  ${signed?`<nav>${btn('catalog',site.label,'navitem selected')}${btn('history',site.history,'navitem')}${vpn?btn('donate','Донат','navitem'):''}</nav>`:''}
  <div class="tools">${signed?iconBtn('favorites','Heart','Избранное',favorites?'liked':'')+btn('profile',`<b>${me.nick[0].toUpperCase()}</b><span>${me.nick}</span>`,'avatar','aria-label="Профиль"'):
- `<a href="../index.html" class="gallery-link">${I('LayoutGrid',17)}Все проекты</a>${iconBtn('info','CircleHelp','Как это работает?')}`}</div></header>`
+ `<a href="../index.html#works" class="gallery-link">${I('LayoutGrid',17)}Все проекты</a>${iconBtn('info','CircleHelp','Как это работает?')}`}</div></header>`
 }
 actions.info=()=>show('Как это работает?',`<p>${site.intro}</p><p>Создай локальный профиль с тестовым паролем. После демооплаты через СБП получишь отдельные логин и пароль для доступа к заказу.</p><p>Все данные остаются в этом браузере. После очистки данных сайта они исчезнут. Оплата, ${vpn?'VPN и донаты':'запись и расписание'} работают в деморежиме.</p>${mainBtn('close','Понятно','Check')}`)
 function poster(){
@@ -117,10 +117,10 @@ function reset(){filter=-1;favorites=false;order=old=null}
 
 function product(i){
  let [name,price,desc,icon,a,b]=items[i],liked=me.hearts.includes(i)
- return `<article class="card enter" style="--delay:${i*.055}s"><div class="media">
+ return `<article class="card enter slot${i}" style="--delay:${i*.055}s"><div class="media">
  <button class="picture" data-act="choose:${i}" aria-label="Подробнее о ${name}"><img src="${image(i+1)}" alt=""></button>
  ${iconBtn('heart:'+i,'Heart',liked?'Убрать из избранного':'В избранное',liked?'liked':'')}
- </div><div class="cardbody">
+ </div><div class="cardbody"><div class="indexNo">0${i+1}</div>
  <div class="cardtitle"><h2>${name}</h2>${I(icon,23)}</div><p>${desc}</p>
  <div class="specs"><span>${a}</span><span>${b}</span></div>
  <div class="price">${money(price)} <small>${vpn?'/ 30 дней':hourly?'/ час'+(club?' за ПК':''):''}</small></div>
@@ -140,9 +140,10 @@ function catalog(){
  <div class="intro"><div><div class="eyebrow"><i></i>${site.type} &nbsp; / &nbsp; ДЕМО</div>
  <h1>${favorites?'Избранное':site.title}</h1></div>
  ${btn('finder',I('SlidersHorizontal',18)+'Подобрать','outline')}</div>
+ ${club&&!favorites?'<div class="arena"><div><small>CORE &nbsp; / &nbsp; CYBER ARENA</small><h2>ВЫБИРАЙ<br><em>СВОЙ ЗАЛ</em></h2></div><img src="../media/core0.webp" alt=""></div>':''}
  <section class="toolbar"><span>${site.sub}</span><div id="filters"></div></section>
  <div class="grid" id="list"></div>
- <footer><a href="../index.html">${I('LayoutGrid',16)}Все проекты</a>
+ <footer><a href="../index.html#works">${I('LayoutGrid',16)}Все проекты</a>
  ${btn('info',I('CircleHelp',16)+'Как это работает?','link')}<span>Демо · Без списаний</span></footer></main>`
  drawList()
  window.scrollTo(0,0)
@@ -379,7 +380,7 @@ actions.profile=()=>{
  ${btn('history',I('Ticket')+site.history+' · '+me.orders.length+I('ChevronRight'),'row')}${btn('saved',I('Heart')+'Избранное · '+me.hearts.length+I('ChevronRight'),'row')}
  ${me.archive?.length?btn('archive',I('Download')+'Архив обоев'+I('ChevronRight'),'row'):''}
  ${btn('logout',I('LogOut')+'Выйти из профиля','row danger')}
- <a class="row" href="../index.html">${I('LayoutGrid')}Все проекты ${I('ArrowUpRight')}</a>`)
+ <a class="row" href="../index.html#works">${I('LayoutGrid')}Все проекты ${I('ArrowUpRight')}</a>`)
 }
 actions.archive=()=>show('Архив IRIS',me.archive.map(o=>o.items.filter(n=>['iris','pulse','ronin','flux'].includes(n)).map(n=>`<a class="row" download href="${n}.jpg">${n.toUpperCase()} 4K ${I('Download')}</a>`).join('')).join('')||'<p>Нет покупок обоев</p>','profile')
 actions.saved=()=>{favorites=true;filter=-1;catalog()}

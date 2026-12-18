@@ -2,14 +2,102 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#09090b">
-<title>Проекты • lolkik166</title>
-<link rel="stylesheet" href="assets/main.css?v=gallery4">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f9f9f7">
+<title>Юсуф Рагимов — сайты для записи и продаж</title>
+<meta name="description" content="Разрабатываю сайты для бизнеса с онлайн-записью, каталогом и личным кабинетом. Посмотрите пять интерактивных работ и обсудите свой проект со мной.">
+<meta property="og:title" content="Юсуф Рагимов · Дизайн и разработка сайтов">
+<meta property="og:description" content="Пять демопроектов для бизнеса. От онлайн-записи до продажи подписок.">
+<meta property="og:image" content="https://lolkik166.github.io/neon-portfolio/media/share.jpg">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://lolkik166.github.io/neon-portfolio/">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/yr.svg">
+<link rel="stylesheet" href="assets/studio.css?v=yr1">
+<link rel="preload" as="image" href="media/core-catalog.webp">
 </head>
-<body class="home">
-<div id="root"></div>
-<dialog aria-labelledby="heading"><div id="panel"></div></dialog>
-<div role="status" id="notice"></div>
-<script src="assets/icons.js?v=gallery4"></script><script src="assets/sites.js?v=gallery4"></script><script src="assets/gallery.js?v=gallery4"></script>
+<body>
+<svg class="definitions" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol viewBox="0 0 24 24" id="arrow"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+<symbol viewBox="0 0 24 24" id="up"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+<symbol viewBox="0 0 24 24" id="phone"><path d="M5 3h3l2 5-2.2 2.3q1.8 3.8 5.9 5.9L16 14l5 2v3c0 1.2-.9 2.2-2.3 2C10 20.5 3.5 14 3 5.3 2.9 4 3.8 3 5 3Z"/></symbol>
+<symbol viewBox="0 0 24 24" id="chat"><path d="M5.2 18.1A9.5 9.5 0 1 1 9 21l-6.7 1 1.9-6"/><path d="M9 8c-2 1 .9 6.9 5 7.2q2.6 0 1.7-1.6l-1.8-.8-1.1.8-2.6-2.8.6-1.2-.8-1.8Z" stroke-width="1.1" fill="currentColor"/></symbol>
+<symbol viewBox="0 0 24 24" id="cross"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+</defs></svg>
+<header class="wrap mast" id="top">
+<a class="brand" href="#top"><img src="assets/yr.svg" width="44" height="44" alt=""><span>Юсуф Рагимов<small>Веб-разработчик</small></span></a>
+<nav id="nav"><a href="#works">Работы</a><a href="#service">Услуги</a><a href="#faq">Вопросы</a><a href="#contacts">Контакты</a></nav>
+<div class="right"><a class="tel" aria-label="Позвонить Юсуфу +7 996 586-13-94" href="tel:+79965861394"><svg><use href="#phone"/></svg><span>+7 996 586-13-94</span></a>
+<button class="menu" aria-label="Меню" aria-controls="nav" aria-expanded="false"><i></i><i></i></button></div>
+</header>
+<main>
+<section class="wrap hero">
+<div class="lead">
+<div class="kicker"><i></i> Дизайн и разработка</div>
+<h1>Сайты для<br>записи<br><em>и продаж<span>.</span></em></h1>
+<p>Создаю сайты, где клиент может выбрать услугу, найти свободное время и оформить заказ прямо с телефона.</p>
+<div class="actions"><button data-order="" class="primary">Обсудить проект <svg><use href="#up"/></svg></button><a class="textlink" href="#works">Мои работы <svg class="down"><use href="#arrow"/></svg></a></div>
+</div>
+<div class="showcase" aria-label="Примеры работ">
+<div class="field"><div class="aura"></div><div class="grid"></div>
+<div class="mockups"><button class="desktop" aria-label="Посмотреть проект"><span class="browser"><i></i><i></i><i></i><b></b></span><img width="1320" height="890" src="media/core-catalog.webp" alt="Каталог залов CORE"></button>
+<button class="mobile" aria-label="Посмотреть мобильную версию"><span></span><img width="390" height="832" src="media/core-phone.webp" alt="CORE на смартфоне"></button>
+</div>
+</div>
+<div class="rail"><div class="steps"><button id="prev" aria-label="Предыдущая работа"><svg class="left"><use href="#arrow"/></svg></button><button id="next" aria-label="Следующая работа"><svg><use href="#arrow"/></svg></button></div>
+<button id="caption" aria-live="polite">CORE · ПК-клуб <svg><use href="#up"/></svg></button><small id="count">01 / 05</small></div>
+</div>
+</section>
+<section id="works" class="wrap work section">
+<div class="heading"><h2>Избранные <em>работы</em></h2><p>Пять демопроектов. Выберите любой, чтобы посмотреть экраны или пройти оформление заказа.</p></div>
+<div id="projects"></div>
+</section>
+<section class="wrap section service" id="service">
+<div><div class="kicker"><i></i> Услуги</div><h2>Что могу<br><em>сделать</em></h2><p>Сначала обсудим вашу задачу. Затем предложу состав сайта, стоимость и срок разработки.</p></div>
+<div class="services">
+<button data-order="Сайт услуг"><span>01</span><div><h3>Сайт услуг</h3><p>Показать работы, ответить на вопросы и получить заявку в WhatsApp.</p></div><svg><use href="#up"/></svg></button>
+<button data-order="Онлайн-запись"><span>02</span><div><h3>Онлайн-запись</h3><p>Предложить клиенту выбор мастера, места и свободного времени.</p></div><svg><use href="#up"/></svg></button>
+<button data-order="Каталог и заказы"><span>03</span><div><h3>Каталог и заказы</h3><p>Помочь сравнить варианты, подобрать тариф и оформить заказ.</p></div><svg><use href="#up"/></svg></button>
+<button data-order="Личный кабинет"><span>04</span><div><h3>Личный кабинет</h3><p>Дать клиенту доступ к покупкам, истории и управлению записями.</p></div><svg><use href="#up"/></svg></button>
+</div></section>
+<section id="faq" class="wrap section faq">
+<h2>Частые <em>вопросы</em></h2>
+<div>
+<details><summary>Сколько стоит сайт и когда он будет готов?</summary><p>Цена и срок зависят от количества страниц, функций и подключаемых сервисов. Расскажите, какой результат нужен. До начала работ мы согласуем объём, стоимость и сроки.</p></details>
+<details><summary>Что подготовить для первого разговора?</summary><p>Достаточно названия или сферы бизнеса и одной задачи для сайта. Например, «у меня студия, хочу показывать свободные часы». Если есть логотип, фотографии или примеры сайтов, пришлите их в переписке.</p></details>
+<details><summary>Можно сделать сайт в другом стиле?</summary><p>Да. Подберём визуальное направление под вашу аудиторию. Покажу, как будут выглядеть ключевые экраны, и согласуем дизайн до разработки.</p></details>
+<details><summary>Как проверить работы из портфолио?</summary><p>В карточке проекта можно переключать экраны без регистрации. Для интерактивной проверки откройте демо и создайте тестовый профиль. Данные хранятся в этом браузере. Платежи, подключения и бронирования имитируются.</p></details>
+<details><summary>Можно подключить настоящую оплату и запись?</summary><p>При обсуждении проекта отдельно выберем сервисы для оплаты и расписания, определим, где хранить заказы и как уведомлять вас о новых заявках. Эти работы учитываются в расчёте.</p></details>
+</div>
+</section>
+</main>
+<footer id="contacts">
+<div class="wrap">
+<div class="contacthead"><h2>Обсудим<br><em>ваш проект?</em></h2><div><p>Напишите, чем занимаетесь и что должен уметь сайт. Предложу подходящий вариант.</p>
+<a class="primary" href="https://wa.me/79965861394?text=Здравствуйте%2C%20Юсуф%21%20Хочу%20обсудить%20сайт." target="_blank" rel="noopener noreferrer"><svg><use href="#chat"/></svg>Написать в WhatsApp</a>
+<a class="call" href="tel:+79965861394"><svg><use href="#phone"/></svg>+7 996 586-13-94</a>
+</div></div>
+<div class="baseline"><strong>Юсуф Рагимов Равидинович</strong><a href="#top">Наверх <svg class="north"><use href="#arrow"/></svg></a></div></div>
+</footer>
+<dialog id="case" aria-labelledby="caseName">
+<div class="casehead"><div><h2 id="caseName"></h2><p id="caseType"></p></div><button class="close" aria-label="Закрыть"><svg><use href="#cross"/></svg></button></div>
+<div class="casebar"><button data-view="catalog">Каталог</button><button data-view="start">Регистрация</button><button data-view="phone">Телефон</button></div>
+<div class="screen"><img alt="" id="shot"></div>
+<div class="caseinfo"><p id="explain"></p><small>Демоверсия с тестовой регистрацией. Без реальных списаний.</small></div>
+<div class="actions"><a class="primary" id="demo" href="./core/" target="_blank" rel="noopener">Открыть демо <svg><use href="#up"/></svg></a><button id="similar" class="textlink">Хочу похожий сайт <svg><use href="#arrow"/></svg></button></div>
+</dialog>
+<dialog id="request" aria-labelledby="briefTitle">
+<div class="casehead"><h2 id="briefTitle">Обсудить проект</h2><button class="close" aria-label="Закрыть"><svg><use href="#cross"/></svg></button></div>
+<p id="context"></p>
+<div id="options"></div>
+<label for="task">Расскажите о задаче <span>по желанию</span></label>
+<textarea id="task" rows="3" maxlength="600" placeholder="Например, у меня салон. Хочу, чтобы клиенты записывались онлайн."></textarea>
+<p class="hint">Цена и срок зависят от задачи. Откроется WhatsApp с черновиком сообщения. Его можно изменить до отправки.</p>
+<a class="primary" id="message" target="_blank" rel="noopener noreferrer"><svg><use href="#chat"/></svg>Перейти в WhatsApp <svg><use href="#up"/></svg></a>
+<a class="call" href="tel:+79965861394">Или позвонить по номеру +7 996 586-13-94</a>
+</dialog>
+<script src="assets/studio.js?v=yr1"></script>
 </body></html>
