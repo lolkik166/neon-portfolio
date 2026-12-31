@@ -1,0 +1,187 @@
+[
+  {
+    "id": "android",
+    "engine": "chromium",
+    "browser": "159.0.8154.113",
+    "issues": [],
+    "passed": [
+      "WebGL / ready",
+      "next",
+      "prev",
+      "5 samples",
+      "wet / light",
+      "rotation",
+      "3D viewer",
+      "close",
+      "product card",
+      "about / product URL",
+      "mobile menu",
+      "comparison",
+      "keyboard"
+    ],
+    "size": [
+      412,
+      839,
+      2.625
+    ]
+  },
+  {
+    "id": "compact",
+    "engine": "chromium",
+    "browser": "159.0.8154.113",
+    "issues": [],
+    "passed": [
+      "WebGL / ready",
+      "next",
+      "prev",
+      "5 samples",
+      "wet / light",
+      "rotation",
+      "3D viewer",
+      "close",
+      "product card",
+      "about / product URL",
+      "mobile menu",
+      "comparison",
+      "keyboard"
+    ],
+    "size": [
+      320,
+      568,
+      2
+    ]
+  },
+  {
+    "id": "desktop",
+    "engine": "chromium",
+    "browser": "159.0.8154.113",
+    "issues": [],
+    "passed": [
+      "WebGL / ready",
+      "next",
+      "prev",
+      "5 samples",
+      "wet / light",
+      "rotation",
+      "3D viewer",
+      "close",
+      "product card",
+      "about / product URL",
+      "comparison",
+      "keyboard"
+    ],
+    "size": [
+      1440,
+      810,
+      1
+    ],
+    "animation": {
+      "rafPerSecond": 176.72914850334203,
+      "p95": 5.699999999999818,
+      "frames": 973
+    }
+  },
+  {
+    "id": "ios-chrome",
+    "engine": "chromium",
+    "browser": "159.0.8154.113",
+    "issues": [],
+    "passed": [
+      "WebGL / ready",
+      "next",
+      "prev",
+      "5 samples",
+      "wet / light",
+      "rotation",
+      "3D viewer",
+      "close",
+      "product card",
+      "about / product URL",
+      "mobile menu",
+      "comparison",
+      "keyboard"
+    ],
+    "size": [
+      390,
+      664,
+      3
+    ]
+  },
+  {
+    "id": "iphone",
+    "engine": "webkit",
+    "browser": "27.2",
+    "issues": [],
+    "passed": [
+      "WebGL / ready",
+      "next",
+      "prev",
+      "5 samples",
+      "wet / light",
+      "rotation",
+      "3D viewer",
+      "close",
+      "product card",
+      "about / product URL",
+      "mobile menu",
+      "comparison",
+      "keyboard"
+    ],
+    "size": [
+      390,
+      664,
+      3
+    ]
+  },
+  {
+    "id": "tablet",
+    "engine": "chromium",
+    "browser": "159.0.8154.113",
+    "issues": [],
+    "passed": [
+      "WebGL / ready",
+      "next",
+      "prev",
+      "5 samples",
+      "wet / light",
+      "rotation",
+      "3D viewer",
+      "close",
+      "product card",
+      "about / product URL",
+      "mobile menu",
+      "comparison",
+      "keyboard"
+    ],
+    "size": [
+      768,
+      1024,
+      2
+    ]
+  },
+  {
+    "id": "wide",
+    "engine": "chromium",
+    "browser": "159.0.8154.113",
+    "issues": [],
+    "passed": [
+      "WebGL / ready",
+      "next",
+      "prev",
+      "5 samples",
+      "wet / light",
+      "rotation",
+      "3D viewer",
+      "close",
+      "product card",
+      "about / product URL",
+      "comparison",
+      "keyboard"
+    ],
+    "size": [
+      1920,
+      900,
+      1
+    ]
+  }
+]

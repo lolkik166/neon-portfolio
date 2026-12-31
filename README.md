@@ -4,6 +4,7 @@
 
 | Сайт | Что можно попробовать |
 |---|---|
+| [Monster Energy](https://lolkik166.github.io/neon-portfolio/monster-energy/) | Посмотреть 3D-витрину при прокрутке |
 | [VÉLUNE](https://lolkik166.github.io/neon-portfolio/velune/) | Подобрать набор косметики, оформить заказ, открыть «Управление» и изменить товары или статус заказа |
 | [IRIS](https://lolkik166.github.io/neon-portfolio/iris/) | Подобрать VPN по количеству устройств, сроку и бюджету, переключить тестовую локацию |
 | [CORE](https://lolkik166.github.io/neon-portfolio/core/) | Сравнить залы ПК-клуба, выбрать несколько компьютеров и забронировать время |

@@ -1,0 +1,80 @@
+@media(max-aspect-ratio:23/20) {
+ :root{font-size:min(.25641vw,.137vh)}
+ header{height:74rem;left:5.5%;right:5.5%;gap:15rem;z-index:11}
+ .brand img{width:93rem}
+ .switches{margin-left:auto;gap:14rem}
+ .switches button{font-size:10rem;gap:3rem;height:max(44px,44rem)}
+ .switches svg{display:none}
+ .switches i{width:24rem;height:13.6rem}
+ .switches i::after{width:10rem;height:10rem;top:1.8rem;left:1.8rem}
+ [aria-checked=true] i::after{transform:translateX(10.4rem)}
+ #menu{display:flex;flex-direction:column;gap:5rem;width:30rem;height:max(44px,44rem)}
+ #menu span{display:block;width:22rem;height:1.8rem;background:#fff;transition:transform .15s}
+ #menu[aria-expanded=true] span:first-child{transform:translateY(3.4rem) rotate(45deg)}
+ #menu[aria-expanded=true] span:last-child{transform:translateY(-3.4rem) rotate(-45deg)}
+ nav{display:none}
+ nav.open{display:flex;position:fixed;inset:0;transform:none;flex-direction:column;justify-content:center;gap:25rem;background:#050609f7;color:white;font-size:23rem;letter-spacing:-.7rem;z-index:-1}
+ body.hamburger #scene,body.hamburger #orbit{visibility:hidden}
+ .billboard{top:calc(var(--H) * .119);height:calc(var(--H) * .346)}
+ #mark text:first-child,#ink text:first-child{transform:translate(17px,135px) skewX(-9deg) scale(1.33,1)}
+ #mark text:nth-child(2),#ink text:nth-child(2){transform:translate(248px,135px) skewX(-9deg) scale(1.325,1)}
+ .bloom{filter:blur(14px)}
+ .aura{background:radial-gradient(ellipse 75% 47% at 50% 34%,var(--tint),transparent)}
+ #home{height:var(--H)}
+ #hero-text{bottom:calc(145rem + env(safe-area-inset-bottom));width:89%;display:flex;align-items:center;justify-content:space-between;gap:10rem}
+ .copy{margin:0;min-width:0}
+ .eyebrow{font-size:8rem;line-height:11rem;letter-spacing:1.05rem;gap:6rem}
+ .eyebrow::before{font-size:11rem}
+ h1{top:0;font-size:32rem;line-height:1.18;margin:7rem 0 6rem;letter-spacing:-.45rem}
+ h1.wide{font-size:24rem;line-height:37rem}
+ #intro{font-size:10rem;line-height:1.4;letter-spacing:-.25rem}
+ .action{height:43rem;min-width:112rem;padding:0 12rem;font-size:9.6rem;letter-spacing:.55rem;clip-path:polygon(6rem 0,100% 0,100% calc(100% - 6rem),calc(100% - 6rem) 100%,0 100%,0 6rem)}
+ .pick{width:116rem;flex:none;margin:0;padding:0 6rem}
+ .pick svg{width:14rem;height:14rem}
+ .view3d{left:5.5%;transform:none;bottom:calc(223rem + env(safe-area-inset-bottom));height:38rem;font-size:8rem;gap:4rem}
+ .view3d svg{width:11rem;height:11rem}
+ .view3d .turn{width:22rem;height:16rem}
+ .controls{left:5.5%;right:5.5%;width:auto;bottom:calc(12rem + env(safe-area-inset-bottom))}
+ #samples{height:77rem;width:93%;margin:0 auto}
+ .sample:before{height:60rem}
+ .sample:after{left:22%;right:22%;height:1.6rem}
+ .pager{height:44rem;gap:12rem;padding:0;font-size:13rem}
+ .pager b{font-size:11rem}
+ .track{height:1.6rem}
+ .round{width:38rem;height:38rem;border-width:1rem}
+ .round svg{height:15rem;width:15rem}
+ #about{height:var(--H)}
+ #about .halo{background:radial-gradient(ellipse 70% 38% at 46% 31%,var(--tint) 5%,transparent 99%)}
+ .description{top:auto;bottom:calc(31rem + env(safe-area-inset-bottom));transform:none;left:7%;width:86%}
+ #name{font-size:46rem;line-height:1.02;letter-spacing:-.65rem;margin:10rem 0 14rem;white-space:nowrap;transform-origin:20% 50%}
+ #name span,#name em{display:inline}
+ #name em{margin-left:8rem}
+ #name.long,#name.long span{font-size:34rem}
+ #copy{width:100%;font-size:13rem;line-height:19rem;min-height:57rem}
+ .stats{grid-template-columns:repeat(3,1fr);margin-top:16rem}
+ .stats dd{font-size:29rem;line-height:33rem}
+ .stats dt{font-size:10rem;line-height:14rem;margin-top:3rem}
+ .stats small{font-size:10rem;margin-left:4rem}
+ .note{font-size:8rem;margin-top:8rem;line-height:11rem}
+ .detail-links{margin-top:16rem;gap:17rem}
+ .detail-links button{height:42rem;font-size:9rem;padding:0 13rem;gap:7rem}
+ .detail-links svg{width:15rem;height:15rem}
+ .detail-links a{font-size:10rem;padding:4rem 0}
+ #flavors,#comparison{padding:61rem 4% 72rem}
+ #choice,#compare{font-size:34rem;line-height:1.15;letter-spacing:-2rem;margin-top:14rem}
+ .rack{transform:none;display:flex;flex-wrap:wrap;justify-content:center;max-width:680rem;gap:13rem 1%;margin-top:18rem}
+ .card{width:32.5%;height:234rem;padding-bottom:15rem}
+ .card strong{font-size:14.5rem;line-height:19rem;letter-spacing:-.12rem}
+ .card span{font-size:8rem;line-height:11rem;max-width:100%;letter-spacing:-.3rem}
+ .card::before{border-width:1.5rem}
+ .picked{gap:16rem;margin-top:26rem}
+ .picked strong{font-size:19rem}
+ #comparison{min-height:0}
+ table{font-size:12rem;margin:30rem auto}
+ th{padding:9rem 2rem;font-size:9rem}
+ td{padding:15rem 2rem}
+ tbody button{font-size:16rem}
+}
+@media(min-aspect-ratio:23/20) and (max-width:1000px) and (min-height:320px){
+ header{font-size:5.5rem}.switches button{font-size:5.1rem}nav{gap:11rem}
+}

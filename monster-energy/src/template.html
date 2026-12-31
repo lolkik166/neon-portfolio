@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="ru" style="background:#040509">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#040509">
+<meta name="description" content="Пять вкусов Monster Energy. Вращайте банку в 3D и сравнивайте напитки.">
+<title>Monster Energy — Ultra White</title>
+<link rel="icon" type="image/png" href="@@brand.png@@">
+<style>/*STYLE*/</style>
+</head>
+<body>
+<svg aria-hidden="true" width="0" height="0" style="position:absolute">
+ <defs>
+  <symbol id="bolt" viewBox="0 0 24 24"><path d="M12 1h8l-6 8h5L6 24l3-10H4Z" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+  <symbol id="drop" viewBox="0 0 24 24"><path d="M12 2C10 6 4.7 11 4.7 15a7.3 7.3 0 1 0 14.6 0C19.3 11 14 6 12 2Z"/><path d="M8.2 15a3.7 3.7 0 0 0 3.6 3.4"/></symbol>
+  <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.3"/><path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2 2m12 12 2 2M4 20l2-2M18 6l2-2"/></symbol>
+  <symbol id="focus" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></symbol>
+  <symbol id="turn" viewBox="0 0 48 32"><path d="M5 18C-3 31 44 31 44 19c0-2-2-4-6-5M4 24v-7l7 2" stroke-width="2.1"/><text x="5" y="13" stroke="none" fill="currentColor" font-family="Arial" font-weight="800" font-size="15">360°</text></symbol>
+ </defs>
+</svg>
+<main id="site">
+ <section id="home" aria-label="Главная">
+  <div class="backdrop"></div>
+  <div class="aura"></div>
+  <svg class="billboard" viewBox="0 0 512 253" preserveAspectRatio="none" aria-hidden="true">
+   <defs>
+    <linearGradient id="tint" gradientUnits="userSpaceOnUse" x1="0" y1="-86" x2="0" y2="-4">
+      <stop offset="0" stop-color="var(--top)"/><stop offset=".54" stop-color="var(--middle)"/><stop offset="1" stop-color="var(--end)"/>
+    </linearGradient>
+    <linearGradient id="film" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity=".03"/>
+      <stop offset=".23" stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".36" stop-color="#ffefe9" stop-opacity=".14"/>
+      <stop offset=".49" stop-color="#ffefe9" stop-opacity=".19"/>
+      <stop offset=".59" stop-color="#fff" stop-opacity=".01"/>
+      <stop offset=".71" stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".88" stop-color="#f8eaea" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#fff" stop-opacity=".02"/>
+    </linearGradient>
+    <g id="mark">
+     <text transform="translate(19.6 134.39) skewX(-9) scale(1.196 1)">MON</text>
+     <text transform="translate(272.4 134.39) skewX(-9) scale(1.196 1)">STER</text>
+    </g>
+    <clipPath id="ink"><text transform="translate(19.6 134.39) skewX(-9) scale(1.196 1)">MON</text><text transform="translate(272.4 134.39) skewX(-9) scale(1.196 1)">STER</text></clipPath>
+    <pattern id="flecks" width="151" height="103" patternUnits="userSpaceOnUse"></pattern>
+   </defs>
+   <use href="#mark" fill="var(--accent)" class="bloom"/>
+   <use href="#mark" fill="url(#tint)"/>
+   <path clip-path="url(#ink)" d="M10 40h490v104H10z" fill="url(#film)"/>
+   <path clip-path="url(#ink)" d="M10 40h490v104H10z" fill="url(#flecks)"/>
+  </svg>
+  <header>
+   <a class="brand" href="#home" aria-label="Monster Energy · Главная"><img alt="Monster Energy" src="@@brand.png@@"></a>
+   <nav id="links" aria-label="Разделы"><a href="#home" aria-current="location">Главная</a><a href="#about">О напитке</a><a href="#flavors">Вкусы</a><a href="#comparison">Сравнение</a></nav>
+   <div class="switches">
+    <button id="dew" role="switch" aria-checked="false"><svg><use href="#drop"/></svg>Капли<i></i></button>
+    <button id="light" role="switch" aria-checked="true"><svg><use href="#sun"/></svg>Свет<i></i></button>
+   </div>
+   <button id="menu" aria-label="Меню" aria-expanded="false" aria-controls="links"><span></span><span></span></button>
+  </header>
+  <div id="hero-text">
+   <div class="copy" aria-live="polite">
+    <div class="eyebrow"><span id="line">Monster Ultra</span><b>500 мл</b></div>
+    <h1>Ultra White</h1>
+    <p id="intro">Лёгкий цитрусовый вкус без сахара.</p>
+   </div>
+   <a class="action pick" href="#flavors"><svg><use href="#bolt"/></svg>Выбрать вкус</a>
+  </div>
+  <button class="view3d" data-open><svg class="turn"><use href="#turn"/></svg>3D-режим<svg><use href="#focus"/></svg></button>
+  <div class="controls">
+   <div id="samples" aria-label="Выбор вкуса"></div>
+   <div class="pager">
+    <button id="prev" class="round" aria-label="Предыдущий вкус"><svg><use href="#chevron"/></svg></button>
+    <strong id="index">02</strong><div class="track"><span></span></div><b>05</b>
+    <button id="next" class="round" aria-label="Следующий вкус"><svg><use href="#chevron"/></svg></button>
+   </div>
+  </div>
+ </section>
+ <section id="about" aria-labelledby="name">
+  <div class="halo"></div>
+  <div class="description">
+   <div class="eyebrow">О напитке</div>
+   <h2 id="name"><span>Ultra</span><em>White</em></h2>
+   <p id="copy"></p>
+   <dl class="stats">
+    <div><dt>Объём</dt><dd>500<small>мл</small></dd></div>
+    <div><dt>Кофеин</dt><dd><span id="caffeine"></span><small>мг</small></dd></div>
+    <div><dt>Сахар</dt><dd><span id="sugar"></span><small>г</small></dd></div>
+   </dl>
+   <p class="note">На одну банку для Великобритании. Состав зависит от страны.</p>
+   <div class="detail-links"><button data-open><svg><use href="#focus"/></svg>Рассмотреть в 3D</button><a id="visit" target="_blank" rel="noopener noreferrer">На сайте Monster</a></div>
+  </div>
+ </section>
+ <section id="flavors" aria-labelledby="choice">
+  <div class="eyebrow">Линейка Monster Energy</div>
+  <h2 id="choice">Выбери <em>свой вкус</em></h2>
+  <div class="rack"></div>
+  <div class="picked"><strong>Ultra White</strong><a class="action" href="#about">О напитке</a></div>
+ </section>
+ <section id="comparison" aria-labelledby="compare">
+  <div class="eyebrow">Линейка Monster Energy</div>
+  <h2 id="compare">Сравнение <em>вкусов</em></h2>
+  <table><thead><tr><th>Напиток</th><th>Объём</th><th>Кофеин</th><th>Сахар</th></tr></thead><tbody></tbody></table>
+  <div class="picked"><a class="action" href="#home">Главная</a></div>
+ </section>
+</main>
+<div id="viewer" hidden role="dialog" aria-modal="true" aria-label="Рассмотреть в 3D">
+ <div class="halo"></div>
+ <button class="round" id="close" aria-label="Закрыть"><svg viewBox="0 0 24 24"><path d="m5 5 14 14M19 5 5 19"/></svg></button>
+ <button id="view-prev" class="round" aria-label="Предыдущий вкус"><svg><use href="#chevron"/></svg></button>
+ <button id="view-next" class="round" aria-label="Следующий вкус"><svg><use href="#chevron"/></svg></button>
+ <span></span>
+</div>
+<div id="ground" aria-hidden="true"><i></i></div>
+<canvas id="scene" aria-hidden="true"></canvas>
+<div id="orbit" role="slider" aria-label="Вращение банки" aria-valuemin="0" aria-valuemax="359" aria-valuenow="0" tabindex="0"></div>
+<script>/*JS*/</script>
+</body>
+</html>
